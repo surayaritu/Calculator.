@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen flex items-center justify-center">
+
+    <div class="calculator bg-[#222328] p-5 rounded-2xl shadow-2xl w-[340px]">
+        
+        <!-- Display -->
+        <div class="display bg-[#222328] rounded-xl p-4 mb-4 text-right">
+            <div id="previous" class="text-gray-400 text-lg min-h-7"></div>
+            <div id="display" class="text-white text-4xl font-semibold overflow-hidden">0</div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="grid grid-cols-4 gap-3">
+
+            <button class="calBtn function-btn" data-value="(">(</button>
+            <button class="calBtn function-btn" data-value=")">)</button>
+            <button class="calBtn function-btn" data-value="%">%</button>
+            <button class="calBtn function-btn" data-value="AC">AC</button>
+
+            <button class="calBtn number-btn" data-value="7">7</button>
+            <button class="calBtn number-btn" data-value="8">8</button>
+            <button class="calBtn number-btn" data-value="9">9</button>
+            <button class="calBtn operator-btn" data-value="/">÷</button>
+
+            <button class="calBtn number-btn" data-value="4">4</button>
+            <button class="calBtn number-btn" data-value="5">5</button>
+            <button class="calBtn number-btn" data-value="6">6</button>
+            <button class="calBtn operator-btn" data-value="*">×</button>
+
+            <button class="calBtn number-btn" data-value="1">1</button>
+            <button class="calBtn number-btn" data-value="2">2</button>
+            <button class="calBtn number-btn" data-value="3">3</button>
+            <button class="calBtn operator-btn" data-value="-">−</button>
+
+            <button class="calBtn number-btn" data-value="0">0</button>
+            <button class="calBtn number-btn" data-value=".">.</button>
+            <button class="calBtn equal-btn" data-value="=">=</button>
+            <button class="calBtn operator-btn" data-value="+">+</button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

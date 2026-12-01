@@ -1,0 +1,51 @@
+
+body {
+    background-color: #17181c;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    border: 1px solid #33343b;
+}
+
+.calBtn {
+    height: 65px;
+    border-radius: 50px;
+    font-size: 22px;
+    font-weight: 600;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.calBtn:hover {
+    filter: brightness(1.2);
+}
+
+.calBtn:active {
+    transform: scale(0.95);
+}
+
+.number-btn {
+    background-color: #373a43;
+    color: white;
+}
+
+.function-btn {
+    background-color: #303440;
+    color: #e5e7eb;
+}
+
+.operator-btn {
+    background-color: #303440;
+    color: white;
+}
+
+.equal-btn {
+    background-color: #3478f6;
+    color: white;
+}
+
+#display {
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+}
